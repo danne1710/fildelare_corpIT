@@ -1,0 +1,13 @@
+# Vagrant – lokala VM-filer, ska aldrig in i repot
+.vagrant/
+
+# Hemligheter
+.env
+
+# Vim
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store0
