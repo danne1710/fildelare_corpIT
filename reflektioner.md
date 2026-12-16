@@ -1,7 +1,7 @@
 # Reflektioner
 
 ## Lärdomar
-
+Host-only-nätverket fungerade inte med virtualbox på macOS så bytte till internt nätverk.
 ## Svårigheter
 
 ## Beslut och överväganden
