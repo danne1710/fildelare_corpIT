@@ -1,10 +1,10 @@
 # Reflektioner
 
-## Lärdomar
+# Lärdomar
 Host-only-nätverket fungerade inte med virtualbox på macOS så bytte till internt nätverk.
-## Svårigheter
+# Svårigheter
 
-## Beslut och överväganden
+# Beslut och överväganden
 
-## LLM-användning
+# LLM-användning
 - Använde Claude som bollplank för planering och felsökning.
